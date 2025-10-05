@@ -1,0 +1,1117 @@
+@import url("https://fonts.googleapis.com/css2?family=Avenir:wght@400&family=Montserrat:wght@400;500&display=swap");
+
+.imagePropertiesList {
+  max-height: 400px;
+  overflow-y: auto;
+  margin-bottom: 1rem;
+}
+
+.imagePropertyItem {
+  display: flex;
+  align-items: flex-start;
+  padding: 1rem;
+  border: 1px solid #dee2e6;
+  border-radius: 4px;
+  margin-bottom: 1rem;
+  background: #f8f9fa;
+}
+
+.imagePreview {
+  flex-shrink: 0;
+  margin-right: 1rem;
+}
+
+.propertyImage {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 4px;
+  border: 1px solid #ddd;
+}
+
+.propertyControls {
+  flex: 1;
+}
+
+.propertyGroup {
+  margin-bottom: 0.5rem;
+}
+
+.propertyGroup label {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.propertyGroup input[type="text"] {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.checkboxLabel {
+  display: flex;
+  align-items: center;
+  font-weight: normal;
+  cursor: pointer;
+}
+
+.checkboxLabel input {
+  margin-right: 0.5rem;
+}
+
+/* Yeni buton stili */
+.adminButton.info {
+  background-color: #6f42c1;
+  color: white;
+}
+
+.adminButton.info:hover {
+  background-color: #5a2d91;
+}
+
+.productsSection {
+  padding: 20px 0;
+  margin: 20px 0;
+}
+
+.productsContainerWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.productsContainer {
+  display: flex;
+  overflow-x: auto;
+  gap: 1rem;
+  scroll-behavior: smooth;
+  padding: 10px 0;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.productsContainer::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollButton {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid #ddd;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 18px;
+  color: #333;
+  z-index: 10;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.scrollButton:hover {
+  background: white;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  transform: translateY(-50%) scale(1.05);
+}
+
+.scrollButtonLeft {
+  left: 10px;
+}
+
+.scrollButtonRight {
+  right: 10px;
+}
+
+@media (max-width: 768px) {
+  .scrollButton {
+    width: 35px;
+    height: 35px;
+    font-size: 16px;
+  }
+
+  .scrollButtonLeft {
+    left: 5px;
+  }
+
+  .scrollButtonRight {
+    right: 5px;
+  }
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f9fa;
+  line-height: 1.6;
+}
+
+.registerContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f8f9fa;
+}
+
+.registerForm {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+  border: 1px solid #e0e0e0;
+}
+
+.registerTitle {
+  font-size: 1.5rem;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #333;
+}
+
+.formGroup {
+  margin-bottom: 1rem;
+}
+
+.formLabel {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  color: #555;
+}
+
+.formInput {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.formInput:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+}
+
+.submitButton {
+  width: 100%;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 0.75rem;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.submitButton:hover {
+  background-color: #218838;
+}
+
+.loginLink {
+  text-align: center;
+  margin-top: 1rem;
+  color: #666;
+}
+
+.loginLink a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.loginLink a:hover {
+  text-decoration: underline;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f9fa;
+  line-height: 1.6;
+}
+
+.formContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f8f9fa;
+}
+
+.formBox {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+  border: 1px solid #e0e0e0;
+}
+
+.formTitle {
+  font-size: 1.5rem;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #333;
+}
+
+.formGroup {
+  margin-bottom: 1rem;
+}
+
+.formLabel {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  color: #555;
+}
+
+.formInput {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.formInput:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+}
+
+.submitButton {
+  width: 100%;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 0.75rem;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.submitButton:hover {
+  background-color: #0056b3;
+}
+
+.formLink {
+  text-align: center;
+  margin-top: 1rem;
+  color: #666;
+}
+
+.formLink a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.formLink a:hover {
+  text-decoration: underline;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #333;
+  text-decoration: none;
+}
+
+.navButtons {
+  display: flex;
+  gap: 1rem;
+}
+
+.navButton {
+  padding: 0.5rem 1rem;
+  border: 1px solid #007bff;
+  border-radius: 4px;
+  text-decoration: none;
+  color: #007bff;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.navButton:hover {
+  background-color: #007bff;
+  color: white;
+}
+
+.navButton.primary {
+  background-color: #007bff;
+  color: white;
+}
+
+.navButton.primary:hover {
+  background-color: #0056b3;
+}
+
+.homeContainer {
+  padding-top: 80px;
+  min-height: 100vh;
+}
+
+.heroSection {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.heroTitle {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.heroSubtitle {
+  font-size: 1.25rem;
+  margin-bottom: 2rem;
+  opacity: 0.9;
+}
+
+.heroButton {
+  display: inline-block;
+  padding: 0.75rem 2rem;
+  background-color: white;
+  color: #667eea;
+  text-decoration: none;
+  border-radius: 4px;
+  font-weight: 600;
+  transition: transform 0.3s ease;
+}
+
+.heroButton:hover {
+  transform: translateY(-2px);
+}
+
+.featuresSection {
+  padding: 4rem 2rem;
+  background-color: white;
+}
+
+.sectionTitle {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 3rem;
+  color: #333;
+}
+
+.featuresGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.featureCard {
+  padding: 2rem;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.featureCard:hover {
+  transform: translateY(-5px);
+}
+
+.featureIcon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.featureTitle {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.featureDescription {
+  color: #666;
+  line-height: 1.6;
+}
+
+.footer {
+  text-align: center;
+  padding: 2rem;
+  background-color: #333;
+  color: white;
+}
+
+.adminContainer {
+  padding-top: 80px;
+  min-height: 100vh;
+  background-color: #f8f9fa;
+}
+
+.adminHeader {
+  background-color: white;
+  padding: 2rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+}
+
+.adminTitle {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.adminActions {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.adminButton {
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.adminButton.primary {
+  background-color: #007bff;
+  color: white;
+}
+
+.adminButton.primary:hover {
+  background-color: #0056b3;
+}
+
+.adminButton.success {
+  background-color: #28a745;
+  color: white;
+}
+
+.adminButton.danger {
+  background-color: #dc3545;
+  color: white;
+}
+
+.adminButton.danger:hover {
+  background-color: #c82333;
+}
+
+.adminTable {
+  width: 100%;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.adminTable table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.adminTable th,
+.adminTable td {
+  padding: 1rem;
+  text-align: left;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.adminTable th {
+  background-color: #f8f9fa;
+  font-weight: 600;
+  color: #333;
+}
+
+.adminTable tr:hover {
+  background-color: #f8f9fa;
+}
+
+.adminFormOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+}
+
+.adminForm {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 8px;
+  width: 90%;
+  max-width: 600px;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.formRow {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.formGroup {
+  flex: 1;
+  margin-bottom: 1rem;
+}
+
+.formGroup label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  color: #333;
+}
+
+.formGroup input,
+.formGroup textarea,
+.formGroup select {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.formGroup textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.formActions {
+  display: flex;
+  gap: 1rem;
+  justify-content: flex-end;
+  margin-top: 2rem;
+}
+
+.imageManagement {
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.imageItem {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.5rem;
+  border-bottom: 1px solid #eee;
+}
+
+.imageItem:last-child {
+  border-bottom: none;
+}
+
+.imagePreview {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.imageInfo {
+  flex: 1;
+}
+
+.imageActions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.errorMessage {
+  padding: 0.75rem;
+  background-color: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+  border-radius: 4px;
+  margin-bottom: 1rem;
+}
+
+.successMessage {
+  padding: 0.75rem;
+  background-color: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+  border-radius: 4px;
+  margin-bottom: 1rem;
+}
+
+.product-images {
+  margin-bottom: 16px;
+}
+
+.main-image-container {
+  width: 100%;
+  height: 200px;
+  margin-bottom: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  background-color: #f5f5f5;
+  border-radius: 4px;
+  position: relative;
+  min-height: 200px;
+  max-height: 200px;
+  flex-shrink: 0;
+}
+
+.main-product-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+
+  flex-shrink: 0;
+}
+
+.no-image-placeholder,
+.image-fallback {
+  color: #999;
+  font-size: 14px;
+  text-align: center;
+  width: 100%;
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.image-selector {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.product-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
+  margin: 16px;
+  width: 300px;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+.radio-label {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  position: relative;
+}
+
+.radio-input {
+  display: none;
+}
+
+.radio-custom {
+  width: 20px;
+  height: 20px;
+  border: 2px solid #ddd;
+  border-radius: 50%;
+  position: relative;
+  transition: all 0.2s ease;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.radio-input:checked + .radio-custom {
+  border-color: #333;
+  transform: scale(1.1);
+  box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.1);
+}
+
+.radio-input:checked + .radio-custom::after {
+  display: none;
+}
+
+.color-red {
+  background-color: #ff0000;
+}
+.color-blue {
+  background-color: #0000ff;
+}
+.color-green {
+  background-color: #008000;
+}
+.color-yellow {
+  background-color: #ffff00;
+}
+.color-purple {
+  background-color: #800080;
+}
+.color-orange {
+  background-color: #ffa500;
+}
+.color-pink {
+  background-color: #ffc0cb;
+}
+.color-black {
+  background-color: #000000;
+}
+.color-white {
+  background-color: #ffffff;
+  border-color: #ccc;
+}
+.color-gray {
+  background-color: #808080;
+}
+.color-brown {
+  background-color: #a52a2a;
+}
+.color-cyan {
+  background-color: #00ffff;
+}
+.color-magenta {
+  background-color: #ff00ff;
+}
+.color-lime {
+  background-color: #00ff00;
+}
+.color-maroon {
+  background-color: #800000;
+}
+.color-navy {
+  background-color: #000080;
+}
+.color-olive {
+  background-color: #808000;
+}
+.color-teal {
+  background-color: #008080;
+}
+.color-silver {
+  background-color: #c0c0c0;
+}
+.color-gold {
+  background-color: #ffd700;
+}
+.color-coral {
+  background-color: #ff7f50;
+}
+.color-indigo {
+  background-color: #4b0082;
+}
+.color-violet {
+  background-color: #ee82ee;
+}
+.color-yellow-orange {
+  background-color: #ffae42;
+}
+
+.color-default-color {
+  background-color: #007bff;
+}
+
+.color-white {
+  background-color: #ffffff;
+  border-color: #666;
+}
+
+.product-info {
+  text-align: left;
+}
+
+.product-name {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 500;
+  font-size: 15px;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.product-price {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 400;
+  font-size: 15px;
+  font-weight: bold;
+  color: #e44d26;
+  margin-bottom: 4px;
+}
+
+.product-stock,
+.product-popularity,
+.product-weight {
+  font-family: "Avenir", sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  color: #666;
+  margin-bottom: 2px;
+}
+.product-popularity {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.stars-container {
+  display: flex;
+  gap: 2px;
+}
+
+.star {
+  font-size: 16px;
+  color: #ddd;
+  position: relative;
+}
+
+.star.full {
+  color: #ffc107;
+}
+
+.star.empty {
+  color: #ddd;
+}
+
+.star.partial {
+  position: relative;
+  color: #ddd;
+}
+
+.star.partial .star-background {
+  color: #ddd;
+}
+
+.star.partial .star-foreground {
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: #ffc107;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.score-text {
+  font-size: 12px;
+  color: #666;
+}
+.adminHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem;
+  background: #f8f9fa;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.adminTitle {
+  margin: 0;
+  color: #333;
+}
+
+.adminActions {
+  display: flex;
+  gap: 1rem;
+}
+
+.adminButton {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.2s;
+}
+
+.adminButton.primary {
+  background-color: #007bff;
+  color: white;
+}
+
+.adminButton.secondary {
+  background-color: #6c757d;
+  color: white;
+}
+
+.adminButton.danger {
+  background-color: #dc3545;
+  color: white;
+}
+
+.adminButton:hover {
+  opacity: 0.9;
+}
+
+.adminTable {
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.adminTable table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.adminTable th,
+.adminTable td {
+  padding: 1rem;
+  text-align: left;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.adminTable th {
+  background-color: #f8f9fa;
+  font-weight: 600;
+}
+
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modalContent {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  width: 90%;
+  max-width: 500px;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.formGroup {
+  margin-bottom: 1rem;
+}
+
+.formGroup label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+}
+
+.formGroup input {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.formActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+.selectedFiles {
+  margin: 1rem 0;
+  padding: 1rem;
+  background: #f8f9fa;
+  border-radius: 4px;
+  border: 1px solid #dee2e6;
+}
+
+.selectedFiles h4 {
+  margin: 0 0 0.5rem 0;
+  font-size: 14px;
+  color: #333;
+}
+
+.selectedFiles ul {
+  margin: 0;
+  padding-left: 1.5rem;
+}
+
+.selectedFiles li {
+  font-size: 12px;
+  color: #666;
+  margin-bottom: 0.25rem;
+}
+
+.adminButton.secondary {
+  background-color: #17a2b8;
+  color: white;
+}
+
+.adminButton.secondary:hover {
+  background-color: #138496;
+}
+
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modalContent {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  width: 90%;
+  max-width: 500px;
+  max-height: 90vh;
+  overflow-y: auto;
+}
